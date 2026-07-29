@@ -54,7 +54,7 @@ The following images are generated screenshots of the running JavaFX application
 
 The home screen is the first screen shown when the application starts.
 
-![Home screen output](docs/screenshots/home-screen.png)
+![Home screen output](screenshots/home.png)
 
 Home screen controls:
 
@@ -70,7 +70,7 @@ Home screen controls:
 
 The instructions screen displays the rules inside a read-only text area.
 
-![Instructions screen output](docs/screenshots/instructions-screen.png)
+![Instructions screen output](screenshots/instructions.png)
 
 Instructions screen controls:
 
@@ -83,7 +83,7 @@ Instructions screen controls:
 
 The easy mode screen appears after clicking the `Easy` button.
 
-![Easy mode output](docs/screenshots/easy-mode-screen.png)
+![Easy mode output](screenshots/easy.png)
 
 Easy mode controls:
 
@@ -100,7 +100,7 @@ Easy mode controls:
 
 The hard mode screen appears after clicking the `Hard` button.
 
-![Hard mode output](docs/screenshots/hard-mode-screen.png)
+![Hard mode output](screenshots/hard.png)
 
 Hard mode controls:
 
@@ -117,7 +117,7 @@ Hard mode controls:
 
 The best score screen appears after clicking the `Best Score` button.
 
-![Best score output](docs/screenshots/best-score-screen.png)
+![Best score output](screenshots/bestscore.png)
 
 Best score screen controls:
 
@@ -135,7 +135,7 @@ Best score screen controls:
 
 This screenshot shows the result after selecting the `Display Top 5` radio button.
 
-![Top 5 score output](docs/screenshots/best-score-top5-screen.png)
+![Top 5 score output](screenshots/top5.png)
 
 The `Display Top 5` radio button uses `showTop5(...)`. The method reads scores from both score files, converts each line to an integer, sorts the scores, and displays only the first five values. Since lower attempt counts are better, sorting places the best scores at the top.
 
@@ -143,7 +143,7 @@ The `Display Top 5` radio button uses `showTop5(...)`. The method reads scores f
 
 This screenshot shows the result after selecting the `All` radio button.
 
-![All scores output](docs/screenshots/best-score-all-screen.png)
+![All scores output](screenshots/all.png)
 
 The `All` radio button uses `showAll(...)`. This method reads every line from both score files and shows all saved records without sorting them.
 
@@ -151,7 +151,7 @@ The `All` radio button uses `showAll(...)`. This method reads every line from bo
 
 The win dialog appears when the player guesses the hidden number correctly.
 
-![Win dialog output](docs/screenshots/match-summary-win-dialog.png)
+![Win dialog output](screenshots/win.png)
 
 Win dialog controls:
 
@@ -166,7 +166,7 @@ Win dialog controls:
 
 The loss dialog appears when the player uses all 10 attempts without guessing correctly.
 
-![Loss dialog output](docs/screenshots/match-summary-loss-dialog.png)
+![Loss dialog output](screenshots/lost.png)
 
 Loss dialog controls:
 
